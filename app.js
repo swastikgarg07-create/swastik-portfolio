@@ -113,6 +113,65 @@
         }
       ]
     },
+    'agent-muse': {
+      eyebrow: 'Dedicated UI Architect · frontend-designer',
+      title: 'Muse — Minimalist Interface & Motion Architect',
+      stack: 'HTML · CSS · Vanilla JS · Apple-Grade Design System · 1440×900 Verified',
+      bullets: [
+        'Swastik’s dedicated Frontend &amp; UI Architect subagent equipped with file write/edit and headless browser verification tools.',
+        'Calibrated directly from Apple visual screenshots and screen-recording motion references to build pure <code>#ffffff</code> / <code>#f5f5f7</code> / <code>#000000</code> surfaces, frosted <code>52px</code> sticky headers, <code>24px</code> bento carousels, hairline data tables, and zero-overflow responsive layouts.',
+        'Enforces typography hierarchy, WCAG contrast, keyboard-accessible frosted modals, and visual screenshot inspection before completion.'
+      ],
+      links: [
+        {
+          label: 'GitHub Profile',
+          href: 'https://github.com/swastikgarg07-create',
+          primary: true
+        }
+      ]
+    },
+    'agent-swarm': {
+      eyebrow: 'Parallel Engineering Swarm · 5 Specialist Roles',
+      title: 'Swarm Workers (critic · designer · packager · publisher · verifier)',
+      stack: 'Sentinel ML · Parallel Audit · Ivory Pearl UI · Render / Docker',
+      bullets: [
+        'Coordinated parallel team deployed on <strong>Sentinel ML</strong> so contrast audits, UI refactoring, deployment packaging, and verification run concurrently without bottlenecks.',
+        '<code>critic</code> audits contrast and UX edge cases; <code>designer</code> refactors the Ivory Pearl UI; <code>packager</code> prepares Render/Docker configs; <code>publisher</code> and <code>verifier</code> execute end-to-end validation.'
+      ],
+      links: [
+        {
+          label: 'View Sentinel ML',
+          href: 'https://github.com/swastikgarg07-create/sentinel-ml',
+          primary: true
+        }
+      ]
+    },
+    'agent-browser': {
+      eyebrow: 'Headless QA · browser',
+      title: 'Browser Inspector',
+      stack: 'Headless Chromium / Edge · 1440×900 Viewport · CDP Telemetry',
+      bullets: [
+        'Automated headless browser QA agent verifying exact <code>1440×900</code> layout geometry, zero horizontal overflow (<code>scrollWidth &le; innerWidth</code>), and responsive breakpoints.',
+        'Tests interactive DOM flows (bento carousel navigation, frosted <code>+</code> modal open/close cycles), checks <code>0</code> console/runtime errors, and validates live <code>200 OK</code> route responses.'
+      ],
+      links: []
+    },
+    'agent-resume': {
+      eyebrow: 'Document Sync · resume-editor',
+      title: 'Resume Specialist',
+      stack: 'Single-Page A4 PDF · Metric Sync · Credential Verification',
+      bullets: [
+        'Isolated document agent keeping Swastik’s single-page A4 PDF resume synchronized with verified <strong>Sentinel</strong> &amp; <strong>Cadence</strong> benchmarks.',
+        'Ensures exact consistency across GitHub repository URLs, Live Demo links, Chitkara University CGPA, and all <strong>Anthropic</strong> + <strong>IBM</strong> certifications.'
+      ],
+      links: [
+        {
+          label: 'Open LinkedIn',
+          href: 'https://www.linkedin.com/in/swastik-garg-439531285/',
+          primary: false
+        }
+      ]
+    },
     contact: {
       eyebrow: 'Swastik Garg · Delhi, India 110017',
       title: 'Get in touch',
