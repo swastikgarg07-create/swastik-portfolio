@@ -917,6 +917,100 @@ code {
   font-weight: 600;
 }
 
+/* Section C: Subagents & Muse */
+.agents-section {
+  padding: 96px 0 88px;
+  background-color: var(--bg-page);
+  border-top: 1px solid var(--divider);
+}
+
+.agent-featured {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: 36px;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-card);
+  padding: 36px 36px 56px;
+  margin-bottom: 24px;
+}
+
+.agent-featured__title {
+  margin: 0 0 12px;
+  font-size: clamp(24px, 2.5vw, 30px);
+  line-height: 1.16;
+  font-weight: 700;
+  letter-spacing: -0.022em;
+  color: var(--text-primary);
+}
+
+.agent-featured__desc {
+  margin: 0 0 20px;
+  font-size: 15.5px;
+  line-height: 1.56;
+  color: var(--text-secondary);
+}
+
+.agent-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.agent-tag {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-primary);
+  background-color: #ffffff;
+  border: 1px solid #e5e5ea;
+  border-radius: var(--radius-pill);
+  padding: 5px 12px;
+}
+
+.agent-featured__visual svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.agent-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.agent-card {
+  position: relative;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-card);
+  padding: 30px 26px 72px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s var(--ease-apple);
+}
+
+.agent-card:hover {
+  transform: translateY(-3px);
+}
+
+.agent-card__title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.agent-card__desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.52;
+  color: var(--text-secondary);
+}
+
 /* Footer */
 .footer {
   background-color: var(--bg-soft);
@@ -1080,9 +1174,15 @@ code {
   }
 
   .hero__grid,
-  .dark-band__grid {
+  .dark-band__grid,
+  .agent-featured,
+  .agent-grid {
     grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 28px;
+  }
+
+  .subnav__nav {
+    gap: 16px;
   }
 
   .spec-row {
@@ -1102,7 +1202,7 @@ code {
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
   .subnav__link {
     display: none;
   }
@@ -1129,7 +1229,8 @@ code {
   .reveal,
   .modal,
   .modal-backdrop,
-  .bento-card {
+  .bento-card,
+  .agent-card {
     transition: none;
   }
 }
